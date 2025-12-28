@@ -1,3 +1,8 @@
+#OAuth2
+#OAuth1
+#OpenID Connect
+#OpenID 
+#OpenAPI
 from fastapi import FastAPI, Depends, HTTPException, status
 from typing import Annotated
 from fastapi.security import OAuth2PasswordBearer, OAuth2PasswordRequestForm
